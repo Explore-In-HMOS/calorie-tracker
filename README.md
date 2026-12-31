@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/calorie-tracker/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # Calorie Tracker
 A simple app that helps users track their daily intake of calories, protein, fat, and carbs. It calculates individual progress for each macro and provides an average progress score to monitor overall dietary goals.
